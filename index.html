@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="./assets//css/careers.css" />
     <link rel="stylesheet" href="./assets//css/contact-us.css" />
     <link rel="stylesheet" href="./assets//css/footer.css" />
+    <link rel="stylesheet" href="./assets//css/popup.css" />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
@@ -411,6 +412,7 @@
         </form>
       </div>
     </section>
+
     <section class="careers">
       <div class="careers-container">
         <div class="careers-header">
@@ -526,8 +528,56 @@
         </div>
       </div>
     </footer>
+
+    <!-- POPUP OVERLAY -->
+    <div class="popup-overlay" id="popup">
+      <div class="popup-box">
+        <!-- CLOSE BUTTON -->
+        <span class="close-btn" id="closePopup">&times;</span>
+
+        <div class="form-card">
+          <h2>Get Free Career Guidance</h2>
+          <p>Fill in your details and our counselor will reach out to you.</p>
+
+          <form id="popupForm">
+            <div class="input-group">
+              <input
+                type="text"
+                id="popupUserName"
+                placeholder="Your Name"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <input
+                type="tel"
+                id="popupUserPhone"
+                placeholder="Phone Number"
+                required
+              />
+            </div>
+
+            <div class="input-group">
+              <select id="popupStudentType" required>
+                <option value="" disabled selected>Student Type</option>
+                <option value="School Student">School Student</option>
+                <option value="College Student">College Student</option>
+                <option value="Job Seeker">Job Seeker</option>
+              </select>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              <i class="fa-solid fa-paper-plane"></i> Get Free Career Guidance
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+
     <script src="./assets/js/navbar.js"></script>
     <script src="./assets/js/roadmap.js"></script>
     <script src="./assets/js/contact.js"></script>
+    <script src="./assets/js/popup.js"></script>
   </body>
 </html>

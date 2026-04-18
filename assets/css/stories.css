@@ -1,0 +1,109 @@
+.success {
+  padding: 80px 20px;
+  background-color: #f8fafc; /* Light gray background to separate sections */
+}
+
+.success-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.5rem;
+  color: #1e293b;
+  margin-bottom: 50px;
+  font-weight: 700;
+}
+
+/* Testimonials Layout */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.testimonial-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.quote-icon {
+  font-size: 4rem;
+  color: #bfdbfe;
+  line-height: 1;
+  font-family: serif;
+  margin-bottom: -10px;
+}
+
+.testimonial-text {
+  color: #475569;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.stars {
+  color: #2563eb;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.student-info h4 {
+  color: #1e293b;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.student-info p {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* Statistics Layout */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: #ffffff;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.stat-card h3 {
+  color: #2563eb;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.stat-card p {
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+  .success {
+    padding: 50px 20px;
+  }
+}

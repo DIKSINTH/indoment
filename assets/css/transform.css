@@ -74,6 +74,9 @@
     grid-template-columns: repeat(2, 1fr);
   }
 }
+.why-us {
+  margin-top: 60px;
+}
 
 @media (max-width: 600px) {
   .transform {
